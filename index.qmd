@@ -1,0 +1,32 @@
+---
+pagetitle: "Tommy Jones"
+---
+
+![](images/avatar.jpg){.portrait fig-alt="Tommy Jones"}
+
+# Tommy Jones {.unnumbered}
+
+I'm a statistician and machine learning scientist.
+
+[GitHub](https://github.com/TommyJones) ·
+[LinkedIn](https://www.linkedin.com/in/twjstats/) ·
+[Google Scholar](https://scholar.google.com/citations?user=046KZnAAAAAJ)
+
+## tidylda
+
+![](images/tidylda.png){.pkg-logo fig-alt="tidylda hex logo"}
+
+tidylda is my R package for topic modeling with Latent Dirichlet Allocation.
+It follows tidyverse conventions, and it can use one model as the starting
+point for the next, so you can update a model as new documents arrive.
+
+```r
+install.packages("tidylda")
+```
+
+[Guide](https://tommyjones.github.io/tidylda-guide/) ·
+[CRAN](https://cran.r-project.org/package=tidylda) ·
+[Source](https://github.com/TommyJones/tidylda) ·
+[Paper](https://doi.org/10.21105/joss.06800)
+
+My other packages are on [GitHub](https://github.com/TommyJones?tab=repositories).

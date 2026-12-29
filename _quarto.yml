@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "blog/**/*.qmd"
+
+website:
+  title: "Tommy Jones"
+  site-url: https://www.jonesingfordata.com
+  description: "Tommy Jones, statistician and machine learning scientist. Home of the tidylda R package."
+  search: false
+  navbar:
+    right:
+      - text: Research
+        href: research.qmd
+      - text: Blog
+        href: blog/index.qmd
+      - icon: github
+        href: https://github.com/TommyJones
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/twjstats/
+        aria-label: LinkedIn
+  page-footer:
+    left: "© Thomas W. Jones"
+
+format:
+  html:
+    theme:
+      light: [cosmo, custom.scss]
+      dark: [darkly, custom.scss]
+    toc: false
+    code-copy: false

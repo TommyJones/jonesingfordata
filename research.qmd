@@ -1,0 +1,60 @@
+---
+title: "Research"
+---
+
+My research is on statistical methods for language, mostly topic models and
+Latent Dirichlet Allocation (LDA).
+
+## Publications
+
+- **tidylda: An R Package for Latent Dirichlet Allocation Using 'tidyverse' Conventions.**
+  *Journal of Open Source Software* 9(99), 6800, 2024.
+  [Paper](https://doi.org/10.21105/joss.06800)
+- **Latent Dirichlet Allocation for Natural Language Statistics.**
+  PhD dissertation, George Mason University, 2023.
+  [PDF](https://github.com/TommyJones/dissertation/blob/HEAD/_book/thesis.pdf) ·
+  [Code](https://github.com/TommyJones/dissertation)
+- **A Coefficient of Determination for Probabilistic Topic Models.**
+  arXiv:1911.11061, 2019.
+  [Paper](https://arxiv.org/abs/1911.11061) ·
+  [R package](https://cran.r-project.org/package=mvrsquared)
+
+## Other work
+
+- [Topic Modeling with tidylda](https://tommyjones.github.io/tidylda-guide/),
+  a free online guide (draft)
+- [LDA benchmarks](https://github.com/TommyJones/lda-benchmarks), comparing LDA
+  implementations across R, Python, and Java
+
+## Talks
+
+- **Detecting Automotive Quality & Safety Issues from Consumer Complaints.**
+  R conference (Lander Analytics), 2024.
+  [Video](https://www.youtube.com/watch?v=SNFD8A5iE-o)
+- **Natural Language Statistics with Latent Dirichlet Allocation.**
+  Government & Public Sector R Conference, 2022.
+  [Video](https://www.youtube.com/watch?v=WN-udmSSscM)
+- **tidylda and transfer learning for LDA.** Data Science DC, 2022.
+  [Slides](https://github.com/TommyJones/DSDC-2022-06-14/blob/HEAD/2022-06-14-DSDC.key.pdf) ·
+  [Code](https://github.com/TommyJones/DSDC-2022-06-14)
+- **tidylda: Latent Dirichlet Allocation Using 'tidyverse' Conventions.**
+  Government & Public Sector R Conference, 2021.
+  [Video](https://www.youtube.com/watch?v=Pt6FYgFejvc)
+- **Joint Statistical Meetings, 2021.** Winner, Text Analysis Interest Group
+  presentation competition.
+  [News](https://science.gmu.edu/news/mason-csi-grad-student-wins-presentation-competition-2021-joint-statistical-meetings)
+- **Exploring Diagnostic Test Accuracy with Plotly Dash.**
+  Government & Public Sector R Conference, 2020.
+  [Video](https://www.youtube.com/watch?v=Wo7hpYd6WN8)
+- **Optimizing Topic Models for Classification Tasks.** DC R Conference, 2019.
+  [Video](https://www.youtube.com/watch?v=k6kCSzWigiI) ·
+  [Slides](https://speakerdeck.com/jonest1981/optimizing-topic-models-for-classification-tasks)
+- **A Brief Introduction to Graph Theory.** Data Science DC, 2019.
+  [Slides](https://speakerdeck.com/dsdc/a-brief-introduction-to-graph-theory)
+- **Mining Texts with textmineR.** DC R Conference, 2018.
+  [Video](https://www.youtube.com/watch?v=C39qwwQ7EJ8) ·
+  [Slides](https://speakerdeck.com/jonest1981/an-introduction-to-textminer)
+- **textmineR: NLP with R.** Statistical Programming DC, 2016.
+  [Slides](https://tommyjones.github.io/StatProgDC_2014_04_27/assets/player/KeynoteDHTMLPlayer.html#0)
+- **Introduction to Topic Modeling with LDA and More.** DC NLP, 2014.
+  [Event](https://www.meetup.com/DC-NLP/events/203956152/)
