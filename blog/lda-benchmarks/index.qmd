@@ -1,0 +1,72 @@
+---
+title: "Benchmarking tidylda against eleven other LDA implementations"
+description: "tidylda fit 20 Newsgroups in 3.6 seconds. The next fastest took 7.5."
+date: 2026-12-29
+---
+
+I wrote [tidylda](https://cran.r-project.org/package=tidylda), an R package for
+topic modeling, and I wanted to know how its speed compares with what people
+already use. So I timed it against eleven other implementations of Latent
+Dirichlet Allocation that you can use from R or Python.
+
+On 20 Newsgroups (17,669 documents, 100 topics), tidylda finished in 3.6
+seconds. The next fastest, tomotopy, took 7.5. MALLET took 11.0.
+
+![](fig-speed.png){fig-alt="Dot chart of fit times on 20 Newsgroups. tidylda 3.6 seconds, tomotopy 7.5, MALLET 11.0, scikit-learn 19.0, text2vec 43.5, gensim 56.0, lda 59.2, BigARTM 63.2, pylda 235, topicmodels Gibbs 271, topicmodels VEM 955, textmineR 1660."}
+
+These are wall-clock times for a standard run: 200 iterations for the samplers
+and 10 passes for the variational methods, on up to 12 cores. On one core,
+tidylda took 21.7 seconds and tomotopy 35.0. On a smaller corpus, 2,242
+Associated Press articles, the gap narrows to 1.3 seconds against 1.8.
+
+The slowest entry, textmineR, is also mine.
+
+## Why it's fast now
+
+It didn't used to be. I started tidylda in 2020 and it's been on CRAN since
+2021. For most of that time it used a Gibbs sampler, and a slow one. This year I
+replaced it with a Metropolis-Hastings sampler based on
+[WarpLDA](https://arxiv.org/abs/1510.08628). I did that for speed and
+scalability, because I have big plans for this package.
+
+The new sampler came with a catch. WarpLDA doesn't guarantee convergence to the
+correct posterior, and the version of tidylda now on CRAN (0.1.1) inherits that.
+The development version, which I used for these benchmarks, has a corrected
+sampler. It seems to converge to the right place, but I haven't formally
+verified that yet.
+
+## The same answer on any number of cores
+
+Most multithreaded LDA software gives you a different model depending on how
+many cores you use. tidylda gives you exactly the same one, so a model fit on a
+laptop can be reproduced on a server.
+
+![](fig-invariance.png){fig-alt="Line chart of topic coherence against number of threads on two corpora. The lines for tidylda and BigARTM are flat. The lines for MALLET, tomotopy, scikit-learn and gensim move up and down."}
+
+BigARTM comes very close, differing only by rounding. For the others, changing
+the core count is a bit like changing the random seed.
+
+## It doesn't find better topics
+
+I scored every model with the same code, using topic coherence and R². gensim,
+scikit-learn and BigARTM had lower coherence than the rest. The other nine were
+too close together for me to rank.
+
+![](fig-frontier.png){fig-alt="Line charts of topic coherence against single-threaded fit time for all twelve implementations on two corpora. Most end at similar coherence; gensim, scikit-learn and BigARTM end lower."}
+
+An iteration isn't worth the same everywhere, either. tidylda's are cheap, but
+it needs more of them. On one core, tomotopy and MALLET reach good coherence
+sooner. If you plan to stop early, look at this chart as well as the first one.
+
+## The fine print
+
+- Every implementation got the same document-term matrix and the same priors,
+  with prior tuning turned off.
+- This was one machine. Your times will differ.
+- The 20 Newsgroups times are single runs. The Associated Press times are
+  medians of three.
+- The corrected sampler isn't on CRAN yet, so the CRAN version of tidylda will
+  give you somewhat different models from the ones I scored here.
+
+The code, the results and a log of the mistakes I fixed along the way are
+[on GitHub](https://github.com/TommyJones/lda-benchmarks).
