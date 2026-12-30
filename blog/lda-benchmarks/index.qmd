@@ -48,11 +48,11 @@ the core count is a bit like changing the random seed.
 
 ## It doesn't find better topics
 
-I scored every model with the same code, using topic coherence and R². gensim,
-scikit-learn and BigARTM had lower coherence than the rest. The other nine were
-too close together for me to rank.
+I scored every model with the same code, using topic coherence and R². On
+20 Newsgroups, gensim, scikit-learn and BigARTM had lower coherence than the
+rest. The other nine were too close together for me to rank.
 
-![](fig-frontier.png){fig-alt="Line charts of topic coherence against single-threaded fit time for all twelve implementations on two corpora. Most end at similar coherence; gensim, scikit-learn and BigARTM end lower."}
+![](fig-frontier.png){fig-alt="Line charts of topic coherence against single-threaded fit time for all twelve implementations on two corpora. On 20 Newsgroups most end at similar coherence, with gensim, scikit-learn and BigARTM lower. On AP, gensim, scikit-learn and topicmodels VEM end lowest."}
 
 An iteration isn't worth the same everywhere, either. tidylda's are cheap, but
 it needs more of them. On one core, tomotopy and MALLET reach good coherence
