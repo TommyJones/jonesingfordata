@@ -75,7 +75,7 @@ The procedure is as follows:
     $W = \frac{1}{m}\sum_{j = 1}^m s^2_j$
     where $s^2_j = \frac{1}{n - 1}\sum_{i=1}^n (\theta_{i,j} - \bar\theta_j)^2$.
 4. Calculate the between chain variance,
-  $B = \frac{n}{m - 1}\sum_{j=1}^m(\bar\theta_j - \bar{\bar\theta})$
+  $B = \frac{n}{m - 1}\sum_{j=1}^m(\bar\theta_j - \bar{\bar\theta})^2$
   where $\bar{\bar\theta} = \frac{1}{m}\sum_{j = 1}^m \bar\theta_j$.
 5. Calculate the variance of $\hat\theta$ as a combination of within chain and between chain variance,
   $\text{var}(\hat\theta) = \left(1 - \frac{1}{n}\right)W + \frac{1}{n}B$.

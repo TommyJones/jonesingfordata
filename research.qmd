@@ -48,8 +48,6 @@ to find vehicle safety problems early.
 - **Detecting Automotive Quality & Safety Issues from Consumer Complaints.**
   Government & Public Sector R Conference, 2024.
   [Video](https://www.youtube.com/watch?v=SNFD8A5iE-o)
-- **R^2^ for Multidimensional Outcomes.**
-  Government & Public Sector R Conference, 2023.
 - **Natural Language Statistics with Latent Dirichlet Allocation.**
   Government & Public Sector R Conference, 2022.
   [Video](https://www.youtube.com/watch?v=WN-udmSSscM)
@@ -57,6 +55,7 @@ to find vehicle safety problems early.
   [Slides](https://github.com/TommyJones/DSDC-2022-06-14/blob/HEAD/2022-06-14-DSDC.key.pdf) ·
   [Code](https://github.com/TommyJones/DSDC-2022-06-14)
 - **tidylda.** Georgetown University GUITAR, 2022.
+  [Slides](slides/tidylda-guitar-2022.pdf)
 - **tidylda: Latent Dirichlet Allocation Using 'tidyverse' Conventions.**
   Government & Public Sector R Conference, 2021.
   [Video](https://www.youtube.com/watch?v=Pt6FYgFejvc)
