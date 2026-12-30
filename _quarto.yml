@@ -16,8 +16,9 @@ website:
     right:
       - text: Research
         href: research.qmd
-      - text: Blog
-        href: blog/index.qmd
+      # Put this back when there is a post to show:
+      # - text: Blog
+      #   href: blog/index.qmd
       - icon: github
         href: https://github.com/TommyJones
         aria-label: GitHub
