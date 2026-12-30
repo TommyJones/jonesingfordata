@@ -6,7 +6,11 @@ pagetitle: "Tommy Jones"
 
 # Tommy Jones {.unnumbered}
 
-I'm a statistician and machine learning scientist.
+I'm a statistician and machine learning scientist. I teach machine learning and
+AI at Georgetown's McDonough School of Business and I'm the CEO and Chief
+Scientist of [DrivePulse](https://www.drivepulse.co). My research is on
+statistical methods for language. I hold a PhD from George Mason University, and
+I'm a Marine Corps veteran.
 
 [GitHub](https://github.com/TommyJones) ·
 [LinkedIn](https://www.linkedin.com/in/twjstats/) ·
