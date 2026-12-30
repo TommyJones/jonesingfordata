@@ -36,6 +36,10 @@ to find vehicle safety problems early.
   [Article](https://www.iqt.org/library/privacy-and-data-science-protecting-sensitive-data-in-the-age-of-analytics)
 - **The Identity of Statistics in Data Science.** *Amstat News*, 2015.
   [Article](https://magazine.amstat.org/blog/2015/11/01/statnews2015/)
+- **Evaluation of the National Science Foundation's Experimental Program to
+  Stimulate Competitive Research (EPSCoR).** With B. Zuckerman, R. Parker, and
+  others. IDA Science and Technology Policy Institute, 2014.
+  [Report](https://epscorspo.nevada.edu/wp-content/uploads/2017/12/STPI-Report-2015.pdf)
 - [Topic Modeling with tidylda](https://tommyjones.github.io/tidylda-guide/),
   a free online guide (draft)
 - [LDA benchmarks](https://github.com/TommyJones/lda-benchmarks), comparing LDA
@@ -79,3 +83,8 @@ to find vehicle safety problems early.
   [Slides](https://tommyjones.github.io/StatProgDC_2014_04_27/assets/player/KeynoteDHTMLPlayer.html#0)
 - **Introduction to Topic Modeling with LDA and More.** DC NLP, 2014.
   [Event](https://www.meetup.com/DC-NLP/events/203956152/)
+- **Zipf's Law and Latent Dirichlet Allocation.** Joint Statistical Meetings, 2014.
+  [Abstract](https://ww2.amstat.org/meetings/jsm/2014/onlineprogram/AbstractDetails.cfm?abstractid=311623)
+- **Natural Language Processing in R.** Statistical Programming DC, 2014.
+  [Slides](https://github.com/TommyJones/StatProgrammingDC_Jul2014/blob/HEAD/TWJ_NLPinR_FINAL.pdf) ·
+  [Code](https://github.com/TommyJones/StatProgrammingDC_Jul2014)
