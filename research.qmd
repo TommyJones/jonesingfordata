@@ -3,10 +3,15 @@ title: "Research"
 ---
 
 My research is on statistical methods for language, mostly topic models and
-Latent Dirichlet Allocation (LDA).
+Latent Dirichlet Allocation (LDA). Lately I've been using consumer complaints
+to find vehicle safety problems early.
 
 ## Publications
 
+- **A Check Engine Light for the Automotive Industry.**
+  With L. Kempegowda, S. Krivo, and A. Ng. *Proceedings of the 28th International
+  Technical Conference on the Enhanced Safety of Vehicles*, 2026.
+  [Paper](https://static.nhtsa.gov/esv/pdf/ESV/Proceedings/28/ESV26-289.pdf)
 - **tidylda: An R Package for Latent Dirichlet Allocation Using 'tidyverse' Conventions.**
   *Journal of Open Source Software* 9(99), 6800, 2024.
   [Paper](https://doi.org/10.21105/joss.06800)
@@ -19,8 +24,18 @@ Latent Dirichlet Allocation (LDA).
   [Paper](https://arxiv.org/abs/1911.11061) ·
   [R package](https://cran.r-project.org/package=mvrsquared)
 
-## Other work
+## Articles and other work
 
+- **Lessons From the TIPM and ICCU: Tracking Single-Module Failures That Present
+  as Many.** *Automotive Engineering*, December 2026.
+  [Article](https://www.mobilityengineeringtech.com/component/content/article/56307-lessons-from-the-tipm-and-iccu-tracking-single-module-failures-that-present-as-many)
+- **IQT Tech Primer: Data Privacy.** In-Q-Tel, 2020.
+  [Primer](https://assets.iqt.org/pdfs/IQT-Tech-Primer_Data-Privacy_October-2020.pdf/web/viewer.html)
+- **Privacy and Data Science: Protecting Sensitive Data in the Age of Analytics.**
+  In-Q-Tel, 2019.
+  [Article](https://www.iqt.org/library/privacy-and-data-science-protecting-sensitive-data-in-the-age-of-analytics)
+- **The Identity of Statistics in Data Science.** *Amstat News*, 2015.
+  [Article](https://magazine.amstat.org/blog/2015/11/01/statnews2015/)
 - [Topic Modeling with tidylda](https://tommyjones.github.io/tidylda-guide/),
   a free online guide (draft)
 - [LDA benchmarks](https://github.com/TommyJones/lda-benchmarks), comparing LDA
@@ -28,20 +43,25 @@ Latent Dirichlet Allocation (LDA).
 
 ## Talks
 
+- **A Check Engine Light for the Automotive Industry.** Enhanced Safety of
+  Vehicles Conference, Toronto, 2026.
 - **Detecting Automotive Quality & Safety Issues from Consumer Complaints.**
-  R conference (Lander Analytics), 2024.
+  Government & Public Sector R Conference, 2024.
   [Video](https://www.youtube.com/watch?v=SNFD8A5iE-o)
+- **R^2^ for Multidimensional Outcomes.**
+  Government & Public Sector R Conference, 2023.
 - **Natural Language Statistics with Latent Dirichlet Allocation.**
   Government & Public Sector R Conference, 2022.
   [Video](https://www.youtube.com/watch?v=WN-udmSSscM)
 - **tidylda and transfer learning for LDA.** Data Science DC, 2022.
   [Slides](https://github.com/TommyJones/DSDC-2022-06-14/blob/HEAD/2022-06-14-DSDC.key.pdf) ·
   [Code](https://github.com/TommyJones/DSDC-2022-06-14)
+- **tidylda.** Georgetown University GUITAR, 2022.
 - **tidylda: Latent Dirichlet Allocation Using 'tidyverse' Conventions.**
   Government & Public Sector R Conference, 2021.
   [Video](https://www.youtube.com/watch?v=Pt6FYgFejvc)
-- **Joint Statistical Meetings, 2021.** Winner, Text Analysis Interest Group
-  presentation competition.
+- **Fine Tuning Latent Dirichlet Allocation for Transfer Learning.** Joint
+  Statistical Meetings, 2021. Co-winner, best presentation in text analysis.
   [News](https://science.gmu.edu/news/mason-csi-grad-student-wins-presentation-competition-2021-joint-statistical-meetings)
 - **Exploring Diagnostic Test Accuracy with Plotly Dash.**
   Government & Public Sector R Conference, 2020.
@@ -49,6 +69,8 @@ Latent Dirichlet Allocation (LDA).
 - **Optimizing Topic Models for Classification Tasks.** DC R Conference, 2019.
   [Video](https://www.youtube.com/watch?v=k6kCSzWigiI) ·
   [Slides](https://speakerdeck.com/jonest1981/optimizing-topic-models-for-classification-tasks)
+- **Trust Me… Privacy and Security in Data Science.** In-Q-Tel podcast, 2019.
+  [Listen](https://www.iqt.org/library/trust-me-privacy-and-security-in-data-science)
 - **A Brief Introduction to Graph Theory.** Data Science DC, 2019.
   [Slides](https://speakerdeck.com/dsdc/a-brief-introduction-to-graph-theory)
 - **Mining Texts with textmineR.** DC R Conference, 2018.
