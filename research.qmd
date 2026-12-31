@@ -49,9 +49,14 @@ to find vehicle safety problems early.
 
 - **A Check Engine Light for the Automotive Industry.** Enhanced Safety of
   Vehicles Conference, Toronto, 2026.
+- **The Great Tech War: Regulating AI.** Panelist, George Mason University, 2025.
+  [Video](https://www.youtube.com/watch?v=hVJ1qrKLz2E)
 - **Detecting Automotive Quality & Safety Issues from Consumer Complaints.**
   Government & Public Sector R Conference, 2024.
   [Video](https://www.youtube.com/watch?v=SNFD8A5iE-o)
+- **Demystifying Artificial Intelligence: Its Impact on Finance and Regulation.**
+  Panelist, Mercatus Center and Financial Technology & Cybersecurity Center, 2022.
+  [Video](https://fast.wistia.net/embed/channel/ur4k40a0hm?wchannelid=ur4k40a0hm&wvideoid=zmc47kj4me)
 - **Natural Language Statistics with Latent Dirichlet Allocation.**
   Government & Public Sector R Conference, 2022.
   [Video](https://www.youtube.com/watch?v=WN-udmSSscM)
